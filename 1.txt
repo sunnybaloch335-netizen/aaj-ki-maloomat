@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آج کی معلومات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌙 آج کی معلومات</h1>
+
+        <div id="date-time">
+            <p id="date"></p>
+            <p id="time"></p>
+        </div>
+
+        <div id="weather">
+            <h2>موسم کی معلومات</h2>
+            <p id="weather-info">لوڈ ہو رہا ہے...</p>
+        </div>
+
+        <div id="currency">
+            <h2>کرنسی ریٹ</h2>
+            <ul id="currency-rates">
+                <li>USD: --</li>
+                <li>SAR: --</li>
+            </ul>
+        </div>
+
+        <div id="todo">
+            <h2>آج کا کام</h2>
+            <input type="text" id="task-input" placeholder="نیا کام لکھیں">
+            <button onclick="addTask()">شامل کریں</button>
+            <ul id="task-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

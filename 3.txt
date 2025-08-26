@@ -1,0 +1,36 @@
+// وقت اور تاریخ
+function updateTime() {
+    const now = new Date();
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    document.getElementById('date').innerText = now.toLocaleDateString('ur-PK', options);
+    document.getElementById('time').innerText = now.toLocaleTimeString('ur-PK');
+}
+setInterval(updateTime, 1000);
+updateTime();
+
+// موسم کی معلومات (OpenWeatherMap API استعمال کریں)
+const weatherApiKey = "YOUR_API_KEY"; // یہاں اپنا API key لگائیں
+const city = "Lahore";
+
+fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&lang=ur&appid=${weatherApiKey}`)
+    .then(response => response.json())
+    .then(data => {
+        const temp = data.main.temp;
+        const description = data.weather[0].description;
+        document.getElementById('weather-info').innerText = `${city} میں درجہ حرارت ${temp}°C، ${description}`;
+    })
+    .catch(() => {
+        document.getElementById('weather-info').innerText = "موسم کی معلومات حاصل نہیں ہو سکیں۔";
+    });
+
+// ٹو-ڈو لسٹ
+function addTask() {
+    const input = document.getElementById('task-input');
+    const task = input.value.trim();
+    if (task) {
+        const li = document.createElement('li');
+        li.innerText = task;
+        document.getElementById('task-list').appendChild(li);
+        input.value = '';
+    }
+}

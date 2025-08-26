@@ -1,0 +1,35 @@
+body {
+    font-family: 'Noto Naskh Arabic', serif;
+    background: #f2f2f2;
+    direction: rtl;
+    text-align: right;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+h1, h2 {
+    color: #2b2b2b;
+}
+
+#task-input {
+    width: 80%;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    margin-top: 5px;
+}
+
+ul {
+    list-style: none;
+    padding-right: 0;
+}
